@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-11-29 | [2076](https://www.leetcode.com/problems/process-restricted-friend-requests/) | [Process Restricted Friend Requests](./Daily_Challenge/2076_Process_Restricted_Friend_Requests.md) | [Python](./Daily_Challenge/2076_Process_Restricted_Friend_Requests.py) | Hard |
 | 2026-11-28 | [3947](https://www.leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Maximum Number of Items From Sale II](./Daily_Challenge/3947_Maximum_Number_of_Items_From_Sale_II.md) | [Python](./Daily_Challenge/3947_Maximum_Number_of_Items_From_Sale_II.py) | Medium |
 | 2026-11-27 | [3946](https://www.leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Maximum Number of Items From Sale I](./Daily_Challenge/3946_Maximum_Number_of_Items_From_Sale_I.md) | [Python](./Daily_Challenge/3946_Maximum_Number_of_Items_From_Sale_I.py) | Medium |
 | 2026-11-26 | [3360](https://www.leetcode.com/problems/stone-removal-game/) | [Stone Removal Game](./Daily_Challenge/3360_Stone_Removal_Game.md) | [Python](./Daily_Challenge/3360_Stone_Removal_Game.py) | Easy |
