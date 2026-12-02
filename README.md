@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-02 | [1202](https://www.leetcode.com/problems/smallest-string-with-swaps/) | [Smallest String With Swaps](./Daily_Challenge/1202_Smallest_String_With_Swaps.md) | [Python](./Daily_Challenge/1202_Smallest_String_With_Swaps.py) | Medium |
 | 2026-12-01 | [1201](https://www.leetcode.com/problems/ugly-number-iii/) | [Ugly Number III](./Daily_Challenge/1201_Ugly_Number_III.md) | [Python](./Daily_Challenge/1201_Ugly_Number_III.py) | Medium |
 | 2026-11-30 | [1357](https://www.leetcode.com/problems/apply-discount-every-n-orders/) | [Apply Discount Every n Orders](./Daily_Challenge/1357_Apply_Discount_Every_n_Orders.md) | [Python](./Daily_Challenge/1357_Apply_Discount_Every_n_Orders.py) | Medium |
 | 2026-11-29 | [2076](https://www.leetcode.com/problems/process-restricted-friend-requests/) | [Process Restricted Friend Requests](./Daily_Challenge/2076_Process_Restricted_Friend_Requests.md) | [Python](./Daily_Challenge/2076_Process_Restricted_Friend_Requests.py) | Hard |
