@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-03 | [1203](https://www.leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Sort Items by Groups Respecting Dependencies](./Daily_Challenge/1203_Sort_Items_by_Groups_Respecting_Dependencies.md) | [Python](./Daily_Challenge/1203_Sort_Items_by_Groups_Respecting_Dependencies.py) | Hard |
 | 2026-12-02 | [1202](https://www.leetcode.com/problems/smallest-string-with-swaps/) | [Smallest String With Swaps](./Daily_Challenge/1202_Smallest_String_With_Swaps.md) | [Python](./Daily_Challenge/1202_Smallest_String_With_Swaps.py) | Medium |
 | 2026-12-01 | [1201](https://www.leetcode.com/problems/ugly-number-iii/) | [Ugly Number III](./Daily_Challenge/1201_Ugly_Number_III.md) | [Python](./Daily_Challenge/1201_Ugly_Number_III.py) | Medium |
 | 2026-11-30 | [1357](https://www.leetcode.com/problems/apply-discount-every-n-orders/) | [Apply Discount Every n Orders](./Daily_Challenge/1357_Apply_Discount_Every_n_Orders.md) | [Python](./Daily_Challenge/1357_Apply_Discount_Every_n_Orders.py) | Medium |
