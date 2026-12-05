@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-05 | [3561](https://www.leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Resulting String After Adjacent Removals](./Daily_Challenge/3561_Resulting_String_After_Adjacent_Removals.md) | [Python](./Daily_Challenge/3561_Resulting_String_After_Adjacent_Removals.py) | Medium |
 | 2026-12-04 | [3884](https://www.leetcode.com/problems/first-matching-character-from-both-ends/) | [First Matching Character From Both Ends](./Daily_Challenge/3884_First_Matching_Character_From_Both_Ends.md) | [Python](./Daily_Challenge/3884_First_Matching_Character_From_Both_Ends.py) | Easy |
 | 2026-12-03 | [1203](https://www.leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Sort Items by Groups Respecting Dependencies](./Daily_Challenge/1203_Sort_Items_by_Groups_Respecting_Dependencies.md) | [Python](./Daily_Challenge/1203_Sort_Items_by_Groups_Respecting_Dependencies.py) | Hard |
 | 2026-12-02 | [1202](https://www.leetcode.com/problems/smallest-string-with-swaps/) | [Smallest String With Swaps](./Daily_Challenge/1202_Smallest_String_With_Swaps.md) | [Python](./Daily_Challenge/1202_Smallest_String_With_Swaps.py) | Medium |
