@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-07 | [2086](https://www.leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Minimum Number of Food Buckets to Feed the Hamsters](./Daily_Challenge/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.md) | [Python](./Daily_Challenge/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.py) | Medium |
 | 2026-12-06 | [2097](https://www.leetcode.com/problems/valid-arrangement-of-pairs/) | [Valid Arrangement of Pairs](./Daily_Challenge/2097_Valid_Arrangement_of_Pairs.md) | [Python](./Daily_Challenge/2097_Valid_Arrangement_of_Pairs.py) | Hard |
 | 2026-12-05 | [3561](https://www.leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Resulting String After Adjacent Removals](./Daily_Challenge/3561_Resulting_String_After_Adjacent_Removals.md) | [Python](./Daily_Challenge/3561_Resulting_String_After_Adjacent_Removals.py) | Medium |
 | 2026-12-04 | [3884](https://www.leetcode.com/problems/first-matching-character-from-both-ends/) | [First Matching Character From Both Ends](./Daily_Challenge/3884_First_Matching_Character_From_Both_Ends.md) | [Python](./Daily_Challenge/3884_First_Matching_Character_From_Both_Ends.py) | Easy |
