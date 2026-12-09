@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-09 | [2301](https://www.leetcode.com/problems/match-substring-after-replacement/) | [Match Substring After Replacement](./Daily_Challenge/2301_Match_Substring_After_Replacement.md) | [Python](./Daily_Challenge/2301_Match_Substring_After_Replacement.py) | Hard |
 | 2026-12-08 | [2256](https://www.leetcode.com/problems/minimum-average-difference/) | [Minimum Average Difference](./Daily_Challenge/2256_Minimum_Average_Difference.md) | [Python](./Daily_Challenge/2256_Minimum_Average_Difference.py) | Medium |
 | 2026-12-07 | [2086](https://www.leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Minimum Number of Food Buckets to Feed the Hamsters](./Daily_Challenge/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.md) | [Python](./Daily_Challenge/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.py) | Medium |
 | 2026-12-06 | [2097](https://www.leetcode.com/problems/valid-arrangement-of-pairs/) | [Valid Arrangement of Pairs](./Daily_Challenge/2097_Valid_Arrangement_of_Pairs.md) | [Python](./Daily_Challenge/2097_Valid_Arrangement_of_Pairs.py) | Hard |
