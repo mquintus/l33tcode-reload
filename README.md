@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-12 | [3732](https://www.leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Maximum Product of Three Elements After One Replacement](./Daily_Challenge/3732_Maximum_Product_of_Three_Elements_After_One_Replacement.md) | [Python](./Daily_Challenge/3732_Maximum_Product_of_Three_Elements_After_One_Replacement.py) | Medium |
 | 2026-12-11 | [3983](https://www.leetcode.com/problems/subsequence-after-one-replacement/) | [Subsequence After One Replacement](./Daily_Challenge/3983_Subsequence_After_One_Replacement.md) | [Python](./Daily_Challenge/3983_Subsequence_After_One_Replacement.py) | Medium |
 | 2026-12-10 | [2295](https://www.leetcode.com/problems/replace-elements-in-an-array/) | [Replace Elements in an Array](./Daily_Challenge/2295_Replace_Elements_in_an_Array.md) | [Python](./Daily_Challenge/2295_Replace_Elements_in_an_Array.py) | Medium |
 | 2026-12-09 | [2301](https://www.leetcode.com/problems/match-substring-after-replacement/) | [Match Substring After Replacement](./Daily_Challenge/2301_Match_Substring_After_Replacement.md) | [Python](./Daily_Challenge/2301_Match_Substring_After_Replacement.py) | Hard |
