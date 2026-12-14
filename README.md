@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-14 | [2088](https://www.leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Count Fertile Pyramids in a Land](./Daily_Challenge/2088_Count_Fertile_Pyramids_in_a_Land.md) | [Python](./Daily_Challenge/2088_Count_Fertile_Pyramids_in_a_Land.py) | Hard |
 | 2026-12-13 | [1844](https://www.leetcode.com/problems/replace-all-digits-with-characters/) | [Replace All Digits with Characters](./Daily_Challenge/1844_Replace_All_Digits_with_Characters.md) | [Python](./Daily_Challenge/1844_Replace_All_Digits_with_Characters.py) | Easy |
 | 2026-12-12 | [3732](https://www.leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Maximum Product of Three Elements After One Replacement](./Daily_Challenge/3732_Maximum_Product_of_Three_Elements_After_One_Replacement.md) | [Python](./Daily_Challenge/3732_Maximum_Product_of_Three_Elements_After_One_Replacement.py) | Medium |
 | 2026-12-11 | [3983](https://www.leetcode.com/problems/subsequence-after-one-replacement/) | [Subsequence After One Replacement](./Daily_Challenge/3983_Subsequence_After_One_Replacement.md) | [Python](./Daily_Challenge/3983_Subsequence_After_One_Replacement.py) | Medium |
