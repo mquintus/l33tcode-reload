@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-16 | [3738](https://www.leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./Daily_Challenge/3738_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element.md) | [Python](./Daily_Challenge/3738_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element.py) | Medium |
 | 2026-12-15 | [1992](https://www.leetcode.com/problems/find-all-groups-of-farmland/) | [Find All Groups of Farmland](./Daily_Challenge/1992_Find_All_Groups_of_Farmland.md) | [Python](./Daily_Challenge/1992_Find_All_Groups_of_Farmland.py) | Medium |
 | 2026-12-14 | [2088](https://www.leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Count Fertile Pyramids in a Land](./Daily_Challenge/2088_Count_Fertile_Pyramids_in_a_Land.md) | [Python](./Daily_Challenge/2088_Count_Fertile_Pyramids_in_a_Land.py) | Hard |
 | 2026-12-13 | [1844](https://www.leetcode.com/problems/replace-all-digits-with-characters/) | [Replace All Digits with Characters](./Daily_Challenge/1844_Replace_All_Digits_with_Characters.md) | [Python](./Daily_Challenge/1844_Replace_All_Digits_with_Characters.py) | Easy |
