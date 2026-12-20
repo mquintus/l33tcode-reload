@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-20 | [2104](https://www.leetcode.com/problems/sum-of-subarray-ranges/) | [Sum of Subarray Ranges](./Daily_Challenge/2104_Sum_of_Subarray_Ranges.md) | [Python](./Daily_Challenge/2104_Sum_of_Subarray_Ranges.py) | Medium |
 | 2026-12-19 | [1961](https://www.leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Check If String Is a Prefix of Array](./Daily_Challenge/1961_Check_If_String_Is_a_Prefix_of_Array.md) | [Python](./Daily_Challenge/1961_Check_If_String_Is_a_Prefix_of_Array.py) | Easy |
 | 2026-12-18 | [3500](https://www.leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | [Minimum Cost to Divide Array Into Subarrays](./Daily_Challenge/3500_Minimum_Cost_to_Divide_Array_Into_Subarrays.md) | [Python](./Daily_Challenge/3500_Minimum_Cost_to_Divide_Array_Into_Subarrays.py) | Hard |
 | 2026-12-17 | [3872](https://www.leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | [Longest Arithmetic Sequence After Changing At Most One Element](./Daily_Challenge/3872_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.md) | [Python](./Daily_Challenge/3872_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element.py) | Medium |
