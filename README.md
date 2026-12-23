@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-23 | [2262](https://www.leetcode.com/problems/total-appeal-of-a-string/) | [Total Appeal of A String](./Daily_Challenge/2262_Total_Appeal_of_A_String.md) | [Python](./Daily_Challenge/2262_Total_Appeal_of_A_String.py) | Hard |
 | 2026-12-22 | [3545](https://www.leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Minimum Deletions for At Most K Distinct Characters](./Daily_Challenge/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.md) | [Python](./Daily_Challenge/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.py) | Easy |
 | 2026-12-21 | [2060](https://www.leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [Check if an Original String Exists Given Two Encoded Strings](./Daily_Challenge/2060_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings.md) | [Python](./Daily_Challenge/2060_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings.py) | Hard |
 | 2026-12-20 | [2104](https://www.leetcode.com/problems/sum-of-subarray-ranges/) | [Sum of Subarray Ranges](./Daily_Challenge/2104_Sum_of_Subarray_Ranges.md) | [Python](./Daily_Challenge/2104_Sum_of_Subarray_Ranges.py) | Medium |
