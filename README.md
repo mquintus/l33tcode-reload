@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-25 | [672](https://www.leetcode.com/problems/bulb-switcher-ii/) | [Bulb Switcher II](./Daily_Challenge/672_Bulb_Switcher_II.md) | [Python](./Daily_Challenge/672_Bulb_Switcher_II.py) | Medium |
 | 2026-12-24 | [319](https://www.leetcode.com/problems/bulb-switcher/) | [Bulb Switcher](./Daily_Challenge/319_Bulb_Switcher.md) | [Python](./Daily_Challenge/319_Bulb_Switcher.py) | Medium |
 | 2026-12-23 | [2262](https://www.leetcode.com/problems/total-appeal-of-a-string/) | [Total Appeal of A String](./Daily_Challenge/2262_Total_Appeal_of_A_String.md) | [Python](./Daily_Challenge/2262_Total_Appeal_of_A_String.py) | Hard |
 | 2026-12-22 | [3545](https://www.leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Minimum Deletions for At Most K Distinct Characters](./Daily_Challenge/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.md) | [Python](./Daily_Challenge/3545_Minimum_Deletions_for_At_Most_K_Distinct_Characters.py) | Easy |
