@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-27 | [3894](https://www.leetcode.com/problems/traffic-signal-color/) | [Traffic Signal Color](./Daily_Challenge/3894_Traffic_Signal_Color.md) | [Python](./Daily_Challenge/3894_Traffic_Signal_Color.py) | Easy |
 | 2026-12-26 | [3842](https://www.leetcode.com/problems/toggle-light-bulbs/) | [Toggle Light Bulbs](./Daily_Challenge/3842_Toggle_Light_Bulbs.md) | [Python](./Daily_Challenge/3842_Toggle_Light_Bulbs.py) | Easy |
 | 2026-12-25 | [672](https://www.leetcode.com/problems/bulb-switcher-ii/) | [Bulb Switcher II](./Daily_Challenge/672_Bulb_Switcher_II.md) | [Python](./Daily_Challenge/672_Bulb_Switcher_II.py) | Medium |
 | 2026-12-24 | [319](https://www.leetcode.com/problems/bulb-switcher/) | [Bulb Switcher](./Daily_Challenge/319_Bulb_Switcher.md) | [Python](./Daily_Challenge/319_Bulb_Switcher.py) | Medium |
