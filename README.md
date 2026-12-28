@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-28 | [3964](https://www.leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [Minimum Lights to Illuminate a Road](./Daily_Challenge/3964_Minimum_Lights_to_Illuminate_a_Road.md) | [Python](./Daily_Challenge/3964_Minimum_Lights_to_Illuminate_a_Road.py) | Medium |
 | 2026-12-27 | [3894](https://www.leetcode.com/problems/traffic-signal-color/) | [Traffic Signal Color](./Daily_Challenge/3894_Traffic_Signal_Color.md) | [Python](./Daily_Challenge/3894_Traffic_Signal_Color.py) | Easy |
 | 2026-12-26 | [3842](https://www.leetcode.com/problems/toggle-light-bulbs/) | [Toggle Light Bulbs](./Daily_Challenge/3842_Toggle_Light_Bulbs.md) | [Python](./Daily_Challenge/3842_Toggle_Light_Bulbs.py) | Easy |
 | 2026-12-25 | [672](https://www.leetcode.com/problems/bulb-switcher-ii/) | [Bulb Switcher II](./Daily_Challenge/672_Bulb_Switcher_II.md) | [Python](./Daily_Challenge/672_Bulb_Switcher_II.py) | Medium |
