@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2026-12-30 | [2053](https://www.leetcode.com/problems/kth-distinct-string-in-an-array/) | [Kth Distinct String in an Array](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.md) | [Python](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.py) | Easy |
 | 2026-12-29 | [3530](https://www.leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [Maximum Profit from Valid Topological Order in DAG](./Daily_Challenge/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.md) | [Python](./Daily_Challenge/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.py) | Hard |
 | 2026-12-28 | [3964](https://www.leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [Minimum Lights to Illuminate a Road](./Daily_Challenge/3964_Minimum_Lights_to_Illuminate_a_Road.md) | [Python](./Daily_Challenge/3964_Minimum_Lights_to_Illuminate_a_Road.py) | Medium |
 | 2026-12-27 | [3894](https://www.leetcode.com/problems/traffic-signal-color/) | [Traffic Signal Color](./Daily_Challenge/3894_Traffic_Signal_Color.md) | [Python](./Daily_Challenge/3894_Traffic_Signal_Color.py) | Easy |
