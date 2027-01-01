@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2027-01-01 | [278](https://www.leetcode.com/problems/first-bad-version/) | [First Bad Version](./Daily_Challenge/278_First_Bad_Version.md) | [Python](./Daily_Challenge/278_First_Bad_Version.py) | Easy |
 | 2026-12-31 | [1791](https://www.leetcode.com/problems/find-center-of-star-graph/) | [Find Center of Star Graph](./Daily_Challenge/1791_Find_Center_of_Star_Graph.md) | [Python](./Daily_Challenge/1791_Find_Center_of_Star_Graph.py) | Easy |
 | 2026-12-30 | [2053](https://www.leetcode.com/problems/kth-distinct-string-in-an-array/) | [Kth Distinct String in an Array](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.md) | [Python](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.py) | Easy |
 | 2026-12-29 | [3530](https://www.leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [Maximum Profit from Valid Topological Order in DAG](./Daily_Challenge/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.md) | [Python](./Daily_Challenge/3530_Maximum_Profit_from_Valid_Topological_Order_in_DAG.py) | Hard |
