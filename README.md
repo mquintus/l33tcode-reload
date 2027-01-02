@@ -10,6 +10,7 @@ Approaches:
 
 | Date       |   #  | Title                         | Solution | Difficulty |
 |------------|------| ----------------------------- | -------- | ---------- | 
+| 2027-01-02 | [1796](https://www.leetcode.com/problems/second-largest-digit-in-a-string/) | [Second Largest Digit in a String](./Daily_Challenge/1796_Second_Largest_Digit_in_a_String.md) | [Python](./Daily_Challenge/1796_Second_Largest_Digit_in_a_String.py) | Easy |
 | 2027-01-01 | [278](https://www.leetcode.com/problems/first-bad-version/) | [First Bad Version](./Daily_Challenge/278_First_Bad_Version.md) | [Python](./Daily_Challenge/278_First_Bad_Version.py) | Easy |
 | 2026-12-31 | [1791](https://www.leetcode.com/problems/find-center-of-star-graph/) | [Find Center of Star Graph](./Daily_Challenge/1791_Find_Center_of_Star_Graph.md) | [Python](./Daily_Challenge/1791_Find_Center_of_Star_Graph.py) | Easy |
 | 2026-12-30 | [2053](https://www.leetcode.com/problems/kth-distinct-string-in-an-array/) | [Kth Distinct String in an Array](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.md) | [Python](./Daily_Challenge/2053_Kth_Distinct_String_in_an_Array.py) | Easy |
